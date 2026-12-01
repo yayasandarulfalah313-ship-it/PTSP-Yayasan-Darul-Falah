@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PTSP Digital - Portal Aplikasi Terpadu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>🚀 PTSP Digital</h1>
+            <p class="tagline">Portal Aplikasi Terpadu — Satu Pintu untuk Semua Kebutuhan</p>
+            
+            <!-- SEARCH BAR -->
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 Cari aplikasi... (contoh: HR, Finance, Email)">
+            </div>
+            
+            <!-- THEME TOGGLE -->
+            <button class="theme-toggle" id="themeToggle" title="Ganti Tema">🌙</button>
+        </div>
+    </header>
+
+    <!-- FILTER KATEGORI -->
+    <section class="filter-section">
+        <div class="filter-buttons" id="filterButtons">
+            <button class="filter-btn active" data-category="all">📋 Semua</button>
+            <button class="filter-btn" data-category="produktivitas">💼 Produktivitas</button>
+            <button class="filter-btn" data-category="keuangan">💰 Keuangan</button>
+            <button class="filter-btn" data-category="hr">👥 HR & SDM</button>
+            <button class="filter-btn" data-category="it">💻 IT & Support</button>
+            <button class="filter-btn" data-category="komunikasi">💬 Komunikasi</button>
+            <button class="filter-btn" data-category="lainnya">📦 Lainnya</button>
+        </div>
+    </section>
+
+    <!-- GRID APLIKASI -->
+    <main class="container">
+        <div class="app-grid" id="appGrid">
+            <!-- Aplikasi akan di-render oleh JavaScript -->
+        </div>
+        
+        <!-- EMPTY STATE -->
+        <div class="empty-state" id="emptyState" style="display:none;">
+            <h2>😕 Tidak ada aplikasi ditemukan</h2>
+            <p>Coba kata kunci lain atau pilih kategori berbeda</p>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 PTSP Digital — Dibuat dengan ❤️ untuk memudahkan pekerjaan Anda</p>
+        <p class="small">Klik kartu aplikasi untuk membuka langsung</p>
+    </footer>
+
+    <!-- MODAL DETAIL -->
+    <div class="modal" id="appModal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
